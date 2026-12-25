@@ -109,7 +109,7 @@ jobs:
         uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
         timeout-minutes: 5
       - name: Set up Node.js
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         timeout-minutes: 5
         with:
           # check-latest: the runner's toolcache can lag a Node security release behind engines.node.
@@ -137,7 +137,7 @@ jobs:
         uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
         timeout-minutes: 5
       - name: Set up Node.js
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         timeout-minutes: 5
         with:
           node-version: "26"
@@ -224,7 +224,7 @@ jobs:
         uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
         timeout-minutes: 5
       - name: Set up Node.js
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         timeout-minutes: 5
         with:
           node-version: "26"
@@ -273,7 +273,7 @@ jobs:
         uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
         timeout-minutes: 5
       - name: Set up Node.js
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         timeout-minutes: 5
         with:
           node-version: "26"
@@ -305,7 +305,7 @@ jobs:
       # The release guard needs synchronous module hooks. Node 26.13.1 was the latest 26.x when the floor was set
       # and the guard's tsx loader was verified on it. Exercise that exact version against a prepared release.
       - name: Set up the lowest Node.js of engines.node
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         timeout-minutes: 5
         with:
           node-version: "26.13.1"
@@ -360,7 +360,7 @@ jobs:
         uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
         timeout-minutes: 5
       - name: Set up Node.js
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         timeout-minutes: 5
         with:
           node-version: "26"
@@ -426,7 +426,7 @@ jobs:
         uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
         timeout-minutes: 5
       - name: Set up Node.js
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         timeout-minutes: 5
         with:
           node-version: "26"
@@ -663,7 +663,7 @@ jobs:
         uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
         timeout-minutes: 5
       - name: Set up Node.js
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         timeout-minutes: 5
         with:
           node-version: "26"
@@ -869,7 +869,7 @@ jobs:
           # fetch-depth: 0 includes all tags, including the v2.0.1 starting release
           fetch-depth: 0
       - name: Set up Node.js for historical releases
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         timeout-minutes: 5
         with:
           node-version: "22"
@@ -883,7 +883,7 @@ jobs:
           npm install -g --prefix "$node_root" "$package_manager"
           echo "JOBRADAR_TRANSITION_NODE22=$node_root" >> "$GITHUB_ENV"
       - name: Set up Node.js
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         timeout-minutes: 5
         with:
           node-version: "26"
