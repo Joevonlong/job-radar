@@ -711,9 +711,9 @@ python-dateutil==3.0.0 \
     # via
     #   -c requirements.txt
     #   pandas
-python-jobspy==1.4.1 \
-    --hash=sha256:602693102e4f60485ef681207386dd9eaf7a4a13914a566a9483cc2a421a98ef \
-    --hash=sha256:8b5ace6c3d19612868d739673d4fcdb8f6f8b428984d44174668dc7ed0599cea
+python-jobspy==1.5.0 \
+    --hash=sha256:83deebd0e50493cec0f2211b522a341a161b70db208e935806b2c6802f13d053 \
+    --hash=sha256:d02853f3f958d916ed9ffcb049557b209f5c09498732be6bf7adee8a9a4f2d4c
     # via
     #   -c requirements.txt
     #   -r requirements.in

@@ -644,9 +644,9 @@ python-dateutil==3.0.0 \
     --hash=sha256:3c79630202e4152c6add678446984236efe4f57e84d8e892aab0637bab82e9fd \
     --hash=sha256:7ebcb3c29a92f3ceafe79a7a48a5c45677e9e004bbeec5742ac0bbb00560b7a2
     # via pandas
-python-jobspy==1.4.1 \
-    --hash=sha256:602693102e4f60485ef681207386dd9eaf7a4a13914a566a9483cc2a421a98ef \
-    --hash=sha256:8b5ace6c3d19612868d739673d4fcdb8f6f8b428984d44174668dc7ed0599cea
+python-jobspy==1.5.0 \
+    --hash=sha256:83deebd0e50493cec0f2211b522a341a161b70db208e935806b2c6802f13d053 \
+    --hash=sha256:d02853f3f958d916ed9ffcb049557b209f5c09498732be6bf7adee8a9a4f2d4c
     # via -r requirements.in
 requests==2.34.2 \
     --hash=sha256:2a0d60c172f83ac6ab31e4554906c0f3b3588d37b5cb939b1c061f4907e278e0 \
